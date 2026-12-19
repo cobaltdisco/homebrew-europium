@@ -10,8 +10,8 @@
 #
 # On each release: publish the .dmg, then bump `version` and `sha256` here.
 cask "europium" do
-  version "159.0.8154.58-1.1.1"
-  sha256 "f059d331a6a9d23dc6f07975eee23dad9dc88d9d21914ea5c06b4db6b55539d2"
+  version "159.0.8154.112-1.1.1"
+  sha256 "4c2138aaaa0eb3871036af8989ec3cf32556aab410ec0b907f70a37f18b9a998"
 
   # No `verified:` here on purpose: the url and homepage share a domain, and
   # Homebrew's audit_unnecessary_verified then treats `verified:` as an error.
